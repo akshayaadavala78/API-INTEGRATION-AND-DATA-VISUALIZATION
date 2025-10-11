@@ -37,3 +37,9 @@ Applications and Use Cases:
 -Data Science Projects: Useful in projects involving real-time data, API handling, and visualization skills.
 -Education: Great for teaching how to connect APIs, work with JSON data, and visualize results.
 -Smart Home/IoT: Can be integrated into systems that adjust based on weather conditions.
+
+*OUTPUT*
+
+![Image](https://github.com/user-attachments/assets/d8aba912-470d-4a91-84e9-c4b4e0c7941a)
+
+
